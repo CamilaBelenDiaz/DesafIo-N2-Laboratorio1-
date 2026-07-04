@@ -1,0 +1,61 @@
+
+h2 {
+    font-family: 'Montserrat';
+    font-size: 50pt;
+    text-align: center;
+    margin: 0;
+    color: white;
+    background-color: black;
+    padding-top: 30px;
+    padding-bottom: 90px;
+}
+
+h1 {
+    font-family: 'Montserrat';
+    font-size: 148pt;
+    text-align: center;
+    margin: 0;
+    color: black;
+    background-color: white;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.titulo2 {
+    font-family: 'Montserrat';
+    font-size: 163pt;
+    text-align: center;
+    margin: 0;
+    color: white;
+    background-color: black;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+h3 {
+    font-family: 'Montserrat';
+    font-weight: semibold;
+    font-size: 36pt;
+    text-align: center;
+    margin: 0;
+    color: black;
+    background-color: white;
+}
+
+strong {
+    font-family: 'Montserrat';
+    font-size: 45pt;
+    color: black;
+}
+
+p {
+    font-family: 'Montserrat';
+    font-weight: semibold;
+    font-size: 44pt;
+    text-align: center;
+    margin: 0;
+    color: white;
+    background-color: black;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
